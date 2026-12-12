@@ -1,0 +1,11 @@
+# Archivos temporales y respaldos de KiCad
+*-backups/
+*.lck
+*.bak
+*.bck
+*.kicad_prl
+fp-info-cache
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
