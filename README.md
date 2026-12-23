@@ -2,6 +2,9 @@
 
 Datalogger en Raspberry pi pico y microPython que mide aceleración, velocidad angular, altitud relativa, y coordenadas de posición. Guarda los datos en una tarjeta microSD en formato CSV.
 
+#Carpetas
+CODIGOS: archivos en python para cada sensor/módudlo
+PCB_kicad: Proyecto en kicad para diagrama y manufactura de PCB
 
 #Conexiones
 -MPU6050 y BMP280 (I2C, 0): SDA → GP0, SCL → GP1, VCC → 3V3
